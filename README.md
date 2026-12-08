@@ -1,59 +1,65 @@
-TINHOC SCORE — QUẢN LÝ ĐIỂM TIN HỌC THEO TT22/2021
+<h1 align="center">TINHOC SCORE — QUẢN LÝ ĐIỂM TIN HỌC THEO TT22/2021</h1>
 
-<p align="center"> <img src="https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white" alt="Python Version" /> <img src="https://img.shields.io/badge/UI-Tkinter-FF6F00?style=flat" alt="UI Kit" /> <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white" alt="Database" /> <img src="https://img.shields.io/badge/Excel-openpyxl-217346?logo=microsoft-excel&logoColor=white" alt="Excel" /> <img src="https://img.shields.io/badge/Charts-Matplotlib-11557c?style=flat" alt="Charts" /> <img src="https://img.shields.io/badge/Data-Pandas-150458?logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Standard-TT22%2F2021-red?style=flat" alt="TT22" /> </p>
-📖 MỤC LỤC
-Giới Thiệu Chung
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white" alt="Python Version" />
+  <img src="https://img.shields.io/badge/UI-Tkinter-FF6F00?style=flat" alt="UI Kit" />
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white" alt="Database" />
+  <img src="https://img.shields.io/badge/Excel-openpyxl-217346?logo=microsoft-excel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Charts-Matplotlib-11557c?style=flat" alt="Charts" />
+  <img src="https://img.shields.io/badge/Data-Pandas-150458?logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Standard-TT22%2F2021-red?style=flat" alt="TT22" />
+</p>
 
-Tính Năng Nổi Bật
+---
 
-Kiến Trúc Hệ Thống
+## 📖 MỤC LỤC
 
-Cấu Trúc Thư Mục Dự Án
+1. [Giới Thiệu Chung](#-giới-thiệu-chung)
+2. [Tính Năng Nổi Bật](#-tính-năng-nổi-bật)
+3. [Kiến Trúc Hệ Thống](#-kiến-trúc-hệ-thống)
+4. [Cấu Trúc Thư Mục Dự Án](#-cấu-trúc-thư-mục-dự-án)
+5. [Hướng Dẫn Cài Đặt & Khởi Chạy](#-hướng-dẫn-cài-đặt--khởi-chạy)
+6. [Công Thức Tính Điểm (TT22/2021)](#-công-thức-tính-điểm-tt222021)
+7. [Định Dạng File Excel](#-định-dạng-file-excel)
+8. [Quy Trình Sử Dụng & Mẹo](#-quy-trình-sử-dụng--mẹo)
+9. [Kiểm Thử Nhanh](#-kiểm-thử-nhanh)
+10. [Thông Tin Phát Triển](#-thông-tin-phát-triển)
 
-Hướng Dẫn Cài Đặt & Khởi Chạy
+---
 
-Công Thức Tính Điểm (TT22/2021)
+## 🌟 GIỚI THIỆU CHUNG
 
-Định Dạng File Excel
+**TINHOC SCORE** là ứng dụng desktop được phát triển bằng **Python**, hỗ trợ giáo viên quản lý điểm và xếp loại học tập **môn Tin học** cho học sinh THCS/THPT theo **Thông tư 22/2021/TT-BGDĐT** của Bộ Giáo dục và Đào tạo. Ứng dụng sử dụng **Tkinter** để xây dựng giao diện, kết hợp **SQLite** để lưu trữ dữ liệu, **openpyxl** để nhập/xuất Excel và **Matplotlib + Pandas** để trực quan hóa thống kê.
 
-Quy Trình Sử Dụng & Mẹo
+Phần mềm giúp tự động hóa việc tính **Điểm trung bình môn học kỳ (ĐTBmhk)**, **Điểm trung bình môn cả năm (ĐTBmcn)** và **xếp loại học tập** (Tốt / Khá / Đạt / Chưa đạt), giảm thiểu sai sót so với tính tay và tiết kiệm thời gian cho giáo viên.
 
-Kiểm Thử Nhanh
+---
 
-Thông Tin Phát Triển
+## ✨ TÍNH NĂNG NỔI BẬT
 
-🌟 GIỚI THIỆU CHUNG
-TINHOC SCORE là ứng dụng desktop được phát triển bằng Python, hỗ trợ giáo viên quản lý điểm và xếp loại học tập môn Tin học cho học sinh THCS/THPT theo Thông tư 22/2021/TT-BGDĐT của Bộ Giáo dục và Đào tạo. Ứng dụng sử dụng Tkinter để xây dựng giao diện, kết hợp SQLite để lưu trữ dữ liệu, openpyxl để nhập/xuất Excel và Matplotlib + Pandas để trực quan hóa thống kê.
+- 🏫 **Quản lý lớp học:** Thêm, sửa, xóa lớp theo khối (6–12) và năm học; hỗ trợ thêm năm học mới với kiểm tra định dạng `YYYY-YYYY`.
+- 👨‍🎓 **Quản lý học sinh:** CRUD học sinh, tìm kiếm không phân biệt dấu tiếng Việt, nhập hàng loạt từ Excel, tải file mẫu chuẩn.
+- 📝 **Quản lý điểm linh hoạt:** Nhập điểm **trực tiếp trên bảng** (bấm đúp ô, `Enter` lưu & xuống dòng, `Esc` hủy), nhập cả dòng qua hộp thoại, hoặc nhập hàng loạt từ Excel.
+- 🧮 **Tính điểm tự động theo TT22:** ĐTBmhk và ĐTBmcn được tính realtime; chỉ tính khi có đủ Giữa kỳ + Cuối kỳ; điểm TX để trống **không** bị tính là 0.
+- ⚙️ **Tùy chỉnh hệ số:** Cho phép đổi hệ số Giữa kỳ / Cuối kỳ (mặc định 2 và 3) ngay trong ứng dụng.
+- 📊 **Thống kê trực quan:** 4 tab phân tích — Phổ điểm, Tỷ lệ xếp loại, So sánh ĐTB giữa các lớp, Danh sách HS giảm điểm HK1 → HK2.
+- 📤 **Xuất Excel:** Xuất bảng điểm học kỳ và bảng tổng hợp cả năm (ĐTBmcn + xếp loại CN) ra file `.xlsx`.
+- 🎨 **Giao diện thân thiện:** Sidebar menu rõ ràng, bảng màu hiện đại, thanh trạng thái phản hồi từng thao tác, mã màu cho mức xếp loại (xanh = Tốt, đỏ = Chưa đạt).
 
-Phần mềm giúp tự động hóa việc tính Điểm trung bình môn học kỳ (ĐTBmhk), Điểm trung bình môn cả năm (ĐTBmcn) và xếp loại học tập (Tốt / Khá / Đạt / Chưa đạt), giảm thiểu sai sót so với tính tay và tiết kiệm thời gian cho giáo viên.
+---
 
-✨ TÍNH NĂNG NỔI BẬT
-🏫 Quản lý lớp học: Thêm, sửa, xóa lớp theo khối (6–12) và năm học; hỗ trợ thêm năm học mới với kiểm tra định dạng YYYY-YYYY.
+## 🏛️ KIẾN TRÚC HỆ THỐNG
 
-👨‍🎓 Quản lý học sinh: CRUD học sinh, tìm kiếm không phân biệt dấu tiếng Việt, nhập hàng loạt từ Excel, tải file mẫu chuẩn.
+Ứng dụng tổ chức theo mô hình **phân lớp chức năng** (Database → Business Logic → UI), tách biệt rõ ràng giữa xử lý dữ liệu, tính toán nghiệp vụ và giao diện:
 
-📝 Quản lý điểm linh hoạt: Nhập điểm trực tiếp trên bảng (bấm đúp ô, Enter lưu & xuống dòng, Esc hủy), nhập cả dòng qua hộp thoại, hoặc nhập hàng loạt từ Excel.
-
-🧮 Tính điểm tự động theo TT22: ĐTBmhk và ĐTBmcn được tính realtime; chỉ tính khi có đủ Giữa kỳ + Cuối kỳ; điểm TX để trống không bị tính là 0.
-
-⚙️ Tùy chỉnh hệ số: Cho phép đổi hệ số Giữa kỳ / Cuối kỳ (mặc định 2 và 3) ngay trong ứng dụng.
-
-📊 Thống kê trực quan: 4 tab phân tích — Phổ điểm, Tỷ lệ xếp loại, So sánh ĐTB giữa các lớp, Danh sách HS giảm điểm HK1 → HK2.
-
-📤 Xuất Excel: Xuất bảng điểm học kỳ và bảng tổng hợp cả năm (ĐTBmcn + xếp loại CN) ra file .xlsx.
-
-🎨 Giao diện thân thiện: Sidebar menu rõ ràng, bảng màu hiện đại, thanh trạng thái phản hồi từng thao tác, mã màu cho mức xếp loại (xanh = Tốt, đỏ = Chưa đạt).
-
-🏛️ KIẾN TRÚC HỆ THỐNG
-Ứng dụng tổ chức theo mô hình phân lớp chức năng (Database → Business Logic → UI), tách biệt rõ ràng giữa xử lý dữ liệu, tính toán nghiệp vụ và giao diện:
-
+```mermaid
 graph TD
-User([Giáo viên]) <-->|Tương tác & Xem| View[giao_dien.py + các trang - Tkinter UI]
-View <-->|Gọi hàm / Nhận kết quả| Modules[quan_ly_lop / quan_ly_hoc_sinh / quan_ly_diem / thong_ke / xuat_du_lieu]
-Modules <-->|Công thức TT22| Calc[tinh_diem.py - ĐTBmhk, ĐTBmcn, Xếp loại]
-Modules <-->|Truy vấn SQL| DB[(database.py - SQLite: NAM_HOC, HOC_KY, LOAI_DIEM, LOP_HOC, HOC_SINH, BANG_DIEM)]
-Modules <-->|Đọc/Ghi| Excel[openpyxl - File .xlsx]
-Modules <-->|Trực quan hóa| Chart[Matplotlib + Pandas]
+    User([Giáo viên]) <-->|Tương tác & Xem| View[giao_dien.py + các trang - Tkinter UI]
+    View <-->|Gọi hàm / Nhận kết quả| Modules[quan_ly_lop / quan_ly_hoc_sinh / quan_ly_diem / thong_ke / xuat_du_lieu]
+    Modules <-->|Công thức TT22| Calc[tinh_diem.py - ĐTBmhk, ĐTBmcn, Xếp loại]
+    Modules <-->|Truy vấn SQL| DB[(database.py - SQLite: NAM_HOC, HOC_KY, LOAI_DIEM, LOP_HOC, HOC_SINH, BANG_DIEM)]
+    Modules <-->|Đọc/Ghi| Excel[openpyxl - File .xlsx]
+    Modules <-->|Trực quan hóa| Chart[Matplotlib + Pandas]
 
     style User fill:#d4ebf2,stroke:#333,stroke-width:2px
     style View fill:#f9f7e8,stroke:#333,stroke-width:2px
@@ -62,9 +68,12 @@ Modules <-->|Trực quan hóa| Chart[Matplotlib + Pandas]
     style DB fill:#ece5f7,stroke:#333,stroke-width:2px
     style Excel fill:#e0f7fa,stroke:#333,stroke-width:2px
     style Chart fill:#fff3e0,stroke:#333,stroke-width:2px
+```
 
 📁 CẤU TRÚC THƯ MỤC DỰ ÁN
 Mã nguồn được phân tách thành các module chuyên biệt theo chức năng:
+
+text
 tinhoc_score/
 ├── main.py # Entry-point: kiểm tra thư viện, khởi tạo DB, mở cửa sổ chính
 ├── README.md # Tài liệu hướng dẫn sử dụng & cài đặt
@@ -88,7 +97,6 @@ tinhoc_score/
 └── exports/ # Thư mục chứa file Excel xuất ra & file mẫu
 ├── test_danh_sach_hoc_sinh.xlsx
 └── test_diem.xlsx
-
 💻 HƯỚNG DẪN CÀI ĐẶT & KHỞI CHẠY
 
 1. Yêu cầu hệ thống
@@ -206,6 +214,6 @@ Công nghệ: Python 3.9+ · Tkinter · SQLite · openpyxl · Matplotlib · Pand
 
 Tác giả: Lê Việt Tiến
 
-Nhóm thực hiện:Nhóm 7 (lớp DH10ST01A)
+Nhóm thực hiện: Nhóm 7 (lớp DH10ST01A)
 
 Năm thực hiện: 2026 – 2027
